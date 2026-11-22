@@ -1,0 +1,24 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "合作計畫｜印刷產業智慧綠能暨能源韌性微電網示範計畫（主視覺）",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photorealistic architectural photography, warm golden-hour sunlight, palette of cobalt blue, warm amber and stone white, clean modern Taiwanese setting. Aerial three-quarter view of a mid-sized printing factory in an industrial park in Taiwan: the entire roof covered with neat rows of dark blue solar panels, one long side facade clad in large colourful art-printed solar panels showing a flowing abstract pattern of cobalt blue and amber ink waves, a row of white battery energy-storage containers beside the building connected by tidy cable trays, a small glowing control room window, trucks loading paper rolls at the dock, clear sky, sense of stable self-sufficient clean power. No text, no numbers, no logos, no watermark.",
+    "caption": "印刷工廠屋頂光電＋彩繪光電立面＋儲能櫃的微電網示範場域概念圖",
+    "alt": "印刷工廠結合屋頂光電、彩繪光電立面與儲能設備的微電網示範場域概念圖"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "合作計畫｜117 年度公有既有建築物能效改善及淨零示範補助計畫",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Photorealistic architectural photography, warm golden-hour sunlight, palette of cobalt blue, warm amber and stone white, clean modern Taiwanese setting. A renovated four-storey Taiwanese government office building after energy-efficiency retrofit: exterior wall wrapped with an insulated ventilated facade of art-printed solar panels in a calm blue-and-white porcelain motif, the flat roof partly covered by a lush green roof garden with low shrubs and walkways and partly by solar panels, people walking in a shaded plaza in front, soft warm evening light. No text, no numbers, no logos, no watermark.",
+    "caption": "公有建築外牆隔熱改善＋屋頂綠化與光電的淨零示範概念圖",
+    "alt": "公有建築外牆加掛彩繪光電隔熱、屋頂綠化與光電的改善概念圖"
+  }
+]

@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AEROSPECT 彩繪光電｜宸田國際有限公司</title>
+<meta name="description" content="AEROSPECT 彩繪光電：彩繪發電 × 建築美學 × 永續未來。讓每一面建築表面，都能發電、說故事、創造價值。宸田國際有限公司。">
+<meta property="og:title" content="AEROSPECT 彩繪光電｜讓建築，成為更美好的力量">
+<meta property="og:description" content="彩繪發電 × 建築美學 × 永續未來。宸田國際有限公司 × 工業技術研究院 合作示範計畫。">
+<meta property="og:image" content="images/collection.webp">
+<meta name="theme-color" content="#14213d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --ink:#16203a; --ink-2:#3a4560; --navy:#14213d; --cobalt:#2448b8; --cobalt-2:#3d63d6;
+  --gold:#e3a13a; --sun:#f7c45e; --amber:#fff3da; --paper:#fbf8f2; --stone:#f1ebe1; --line:#ddd3c3;
+  --green:#1e7a4c; --white:#fff;
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --r:22px; --wrap:1240px; --navh:84px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--navh)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 22px/1.75 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3,p,li{text-wrap:pretty}
+h1,h2,h3{font-family:var(--serif);line-height:1.3;margin:0;letter-spacing:.02em}
+h2{font-size:clamp(34px,4.2vw,56px)}
+h3{font-size:clamp(26px,2.2vw,32px)}
+p{margin:0 0 .8em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:700 20px/1.4 var(--sans);letter-spacing:.14em;color:var(--cobalt)}
+.eyebrow::before{content:"";width:38px;height:3px;background:var(--gold);border-radius:2px}
+.lead{font-size:clamp(22px,1.7vw,26px);color:var(--ink-2);max-width:46em}
+section{position:relative;padding:120px 0}
+.sec-head{display:grid;gap:18px;margin-bottom:56px;max-width:900px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;font:700 21px/1.2 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-sun{background:var(--sun);color:var(--navy)}
+.btn-sun:hover{background:#ffd47a}
+.btn-ghost{border-color:rgba(255,255,255,.8);color:#fff;background:rgba(10,18,38,.25)}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+.btn-ink{background:var(--navy);color:#fff}
+/* PV cell grid texture — borrowed from the module itself */
+.cells{background-image:linear-gradient(rgba(36,72,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(36,72,184,.07) 1px,transparent 1px);background-size:34px 34px}
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;inset:0 0 auto 0;height:var(--navh);z-index:50;display:flex;align-items:center;transition:background .3s,box-shadow .3s;color:#fff}
+.nav.solid{background:rgba(251,248,242,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line);color:var(--ink)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1400px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
+.brand svg{width:200px;height:auto}
+.nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+.nav ul a{display:block;padding:10px 14px;border-radius:999px;font:500 20px/1.2 var(--sans);text-decoration:none}
+.nav ul a:hover{background:rgba(247,196,94,.3)}
+.menu-btn{display:none;background:none;border:2px solid currentColor;color:inherit;border-radius:12px;font:700 20px/1 var(--sans);padding:10px 16px;cursor:pointer}
+@media (max-width:1100px){
+  .menu-btn{display:block}
+  .nav ul{position:absolute;top:var(--navh);right:16px;flex-direction:column;background:#fff;color:var(--ink);border-radius:18px;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.18);display:none;min-width:220px}
+  .nav ul.open{display:flex}
+  .brand svg{width:170px}
+}
+
+/* ---------- HERO (⑧ 縮框開場) ---------- */
+.hero{padding:0;height:185vh;background:var(--navy)}
+.hero-stage{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden}
+.hero-frame{position:absolute;inset:0;transform-origin:50% 40%;overflow:hidden;will-change:transform}
+.hero-frame video,.hero-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-frame::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(10,16,34,.55) 0%,rgba(10,16,34,.35) 40%,rgba(10,16,34,.78) 100%)}
+.hero-copy{position:absolute;inset:0;z-index:2;display:flex;align-items:center;color:#fff}
+.hero-copy .wrap{width:100%;padding-top:60px}
+.hero-logo{width:min(620px,86vw);color:#fff;margin-bottom:22px}
+.hero-sub{font:500 clamp(22px,2vw,28px)/1.5 var(--sans);letter-spacing:.18em;color:var(--sun);margin-bottom:26px}
+.hero h1{font-size:clamp(42px,6vw,84px);font-weight:900;margin-bottom:22px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero p.lead{color:#eef1f8;margin-bottom:34px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px}
+.hero-maker{margin-top:34px;font-size:20px;letter-spacing:.12em;color:#dfe4ef}
+.scroll-cue{position:absolute;z-index:2;left:50%;bottom:26px;transform:translateX(-50%);color:#fff;font-size:20px;letter-spacing:.2em;opacity:.85}
+
+/* ---------- STATS (⑨) ---------- */
+.stats{padding:0;margin-top:-1px;background:var(--navy);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.12)}
+.stat{padding:48px 26px;border-right:1px solid rgba(255,255,255,.12);position:relative}
+.stat:last-child{border-right:0}
+.stat::before{content:"";position:absolute;left:26px;top:0;width:46px;height:4px;background:var(--sun)}
+.stat-num{display:flex;align-items:baseline;font:900 clamp(46px,4.6vw,68px)/1 var(--sans);color:var(--sun);font-variant-numeric:tabular-nums}
+.stat-num .u{white-space:nowrap;font-size:max(20px,.42em);margin-left:6px;color:#fff;font-weight:700}
+.stat-num .sep{display:inline-block}
+.stat-digit{display:inline-block;height:1em;overflow:hidden;line-height:1}
+.stat-digit .reel{display:flex;flex-direction:column;transform:translateY(calc(var(--end) * -1em))}
+.stat-digit .reel span{height:1em;line-height:1}
+.js [data-motion="ready"] .reel{transition:none;transform:translateY(-10em)}
+.js [data-motion="running"] .reel{transition:transform 1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--stat)*70ms + var(--pos)*45ms);transform:translateY(calc(var(--end) * -1em))}
+.stat p{margin:14px 0 0;font-size:21px;color:#d9deea;line-height:1.5}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- BRAND ---------- */
+.brand-sec{background:var(--paper)}
+.brand-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.brand-fig{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px rgba(20,33,61,.18)}
+.brand-fig img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.brand-fig figcaption,.cap{font-size:20px;color:var(--ink-2);padding:14px 4px 0}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.pillar{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px}
+.pillar b{display:block;font:700 22px/1.3 var(--sans);color:var(--navy)}
+.pillar span{font-size:20px;color:var(--ink-2)}
+.pillar i{display:block;width:30px;height:30px;border-radius:8px;margin-bottom:10px;background:var(--c,#2448b8)}
+blockquote.big{margin:0 0 26px;font:700 clamp(30px,3.2vw,44px)/1.4 var(--serif);color:var(--navy)}
+blockquote.big em{font-style:normal;background:linear-gradient(transparent 62%,rgba(247,196,94,.55) 62%)}
+
+/* ---------- COLLECTION (④ 亮點說明卡) ---------- */
+.collection{background:var(--stone)}
+.hs{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px rgba(20,33,61,.18);background:#ddd}
+.hs img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.hs-dot{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:3px solid #fff;background:rgba(36,72,184,.85);color:#fff;font:700 20px/1 var(--sans);cursor:pointer;box-shadow:0 0 0 0 rgba(247,196,94,.7);animation:pulse 2.4s infinite}
+.hs-dot[aria-expanded="true"]{background:var(--gold);color:var(--navy)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(247,196,94,.7)}70%{box-shadow:0 0 0 18px rgba(247,196,94,0)}100%{box-shadow:0 0 0 0 rgba(247,196,94,0)}}
+.hs-beam{position:absolute;height:2px;background:linear-gradient(90deg,var(--sun),#fff);transform-origin:left center;transform:scaleX(0);transition:transform .45s ease;pointer-events:none;box-shadow:0 0 12px var(--sun)}
+.hs-beam.on{transform:scaleX(1)}
+.hs-card{position:absolute;bottom:5%;width:min(360px,40%);padding:20px 22px;border-radius:18px;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);box-shadow:0 18px 40px rgba(0,0,0,.2);opacity:0;transform:translateY(10px);transition:.35s;pointer-events:none}
+.hs-card.on{opacity:1;transform:none;pointer-events:auto}
+.hs-card b{display:block;font:700 24px/1.3 var(--serif);color:var(--navy)}
+.hs-card small{display:block;font-size:20px;letter-spacing:.1em;color:var(--cobalt);margin:4px 0 8px}
+.hs-card p{font-size:20px;line-height:1.6;margin:0;color:var(--ink)}
+.hs-list{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:8px 18px;font:700 20px/1.3 var(--sans);cursor:pointer}
+.chip.on{background:var(--navy);color:#fff}
+.themes{margin-top:90px;display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.theme-row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.theme{margin:0}
+.theme img{width:100%;aspect-ratio:94/212;object-fit:cover;border-radius:14px;box-shadow:0 12px 28px rgba(20,33,61,.15)}
+.theme figcaption{text-align:center;padding-top:10px;font-size:20px;line-height:1.4}
+.theme figcaption b{display:block;font-size:21px;color:var(--navy)}
+.module{margin-top:90px;display:grid;grid-template-columns:1.25fr .75fr;gap:0;background:#0f1730;color:#fff;border-radius:var(--r);overflow:hidden}
+.module img{width:100%;height:100%;object-fit:cover;object-position:30% 50%;min-height:420px}
+.module-body{padding:44px 40px}
+.module-body h3{color:var(--sun);margin-bottom:8px}
+.module-body p{color:#cfd6e6;font-size:20px}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:12px 22px;margin:22px 0 0;font-size:21px}
+.spec dt{color:#aab4cc}
+.spec dd{margin:0;font-weight:700}
+
+/* ---------- TECH ---------- */
+.tech{background:var(--paper)}
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:#fff;padding:18px 0;margin-bottom:64px}
+.marquee-track{display:flex;width:max-content;gap:0;animation:mq 34s linear infinite;animation-play-state:paused}
+.marquee.run .marquee-track{animation-play-state:running}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{font:700 22px/1 var(--sans);color:var(--navy);padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:26px}
+.marquee span::after{content:"";width:9px;height:9px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(300px,auto);gap:20px}
+.card{position:relative;border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover}
+.card .body{padding:22px 24px 24px}
+.card h3{font-size:25px;color:var(--navy);margin-bottom:8px}
+.card p{font-size:20px;line-height:1.6;color:var(--ink-2);margin:0}
+.card .tag{display:inline-block;font:700 20px/1.2 var(--sans);color:var(--cobalt);letter-spacing:.06em;margin-bottom:6px}
+.card.big{grid-column:span 2;grid-row:span 2;background:var(--navy);color:#fff;border:0}
+.card.big video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.card.big h3{color:var(--sun);font-size:30px}
+.card.big p{color:#d3d9e8;font-size:21px}
+.spec-wrap{margin-top:80px;display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.spec-fig{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.spec-fig img{width:100%}
+table.tests{width:100%;border-collapse:collapse;font-size:20px;background:#fff;border-radius:16px;overflow:hidden}
+table.tests caption{text-align:left;font:700 24px/1.4 var(--serif);color:var(--navy);padding:0 0 12px}
+table.tests th{background:var(--green);color:#fff;text-align:left;padding:12px 16px;font-weight:700}
+table.tests td{padding:12px 16px;border-bottom:1px solid #e7e1d6;vertical-align:top}
+table.tests td:first-child{font-weight:700;white-space:nowrap}
+.tests-block+.tests-block{margin-top:28px}
+.note{font-size:20px;color:var(--ink-2);margin-top:18px;padding-left:14px;border-left:4px solid var(--gold)}
+.install{margin-top:90px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.install-fig{margin:0;border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}
+.install-fig img{width:100%}
+.layers{list-style:none;padding:0;margin:24px 0 0;counter-reset:l}
+.layers li{counter-increment:l;display:grid;grid-template-columns:54px 1fr;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.layers li::before{content:counter(l,decimal-leading-zero);font:900 24px/1 var(--sans);color:var(--gold);padding-top:6px}
+.layers b{display:block;color:var(--navy);font-size:23px}
+.layers span{font-size:20px;color:var(--ink-2)}
+
+/* ---------- APPLY ---------- */
+.apply{background:var(--stone)}
+.scenes{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.scene{margin:0;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.scene img{width:100%;aspect-ratio:4/3;object-fit:cover;transform:scale(1.03)}
+.scene figcaption{padding:16px 18px 18px;font-size:20px;line-height:1.45}
+.scene figcaption b{display:block;font-size:22px;color:var(--navy);margin-bottom:4px}
+.where{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.where-card{border-radius:var(--r);overflow:hidden;position:relative;min-height:340px;background:#000}
+.where-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.where-card .txt{position:absolute;left:0;right:0;bottom:0;padding:26px 28px;background:linear-gradient(transparent,rgba(8,14,30,.85));color:#fff}
+.where-card h3{color:#fff}
+.where-card p{margin:6px 0 0;font-size:20px;color:#e3e7f1}
+
+/* ---------- CASE ---------- */
+.case{background:var(--paper)}
+.case-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:start}
+.case-video{border-radius:var(--r);overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(20,33,61,.2)}
+.case-video video{width:100%;aspect-ratio:16/9;object-fit:cover}
+.case-facts{display:grid;gap:14px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+.fact b{display:block;color:var(--navy);font-size:22px}
+.fact span{font-size:20px;color:var(--ink-2)}
+.case-strip{margin-top:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.case-strip figure{margin:0}
+.case-strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;cursor:zoom-in}
+.case-strip figcaption{font-size:20px;color:var(--ink-2);padding-top:8px;line-height:1.45}
+
+/* ---------- PROJECT ---------- */
+.project{background:var(--navy);color:#fff;overflow:hidden}
+.project::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.project .wrap{position:relative}
+.project .eyebrow{color:var(--sun)}
+.project h2{color:#fff}
+.project .lead{color:#d5dbea}
+.partners{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:6px 0 4px}
+.partner{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:14px 22px;border-radius:16px}
+.partner b{font:700 22px/1.3 var(--sans)}
+.partner small{display:block;font-size:20px;color:#b9c3da;line-height:1.3}
+.x{font:900 34px/1 var(--sans);color:var(--sun)}
+.slogan{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.slogan span{background:var(--sun);color:var(--navy);font:900 22px/1 var(--sans);padding:12px 20px;border-radius:12px}
+.proj-hero{margin:46px 0 0;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:stretch}
+.proj-hero figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
+.proj-hero figure img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.system{display:grid;gap:14px}
+.sys{display:grid;grid-template-columns:58px 1fr;gap:16px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:18px 20px}
+.sys i{width:58px;height:58px;border-radius:14px;display:grid;place-items:center;background:rgba(247,196,94,.16);color:var(--sun)}
+.sys b{display:block;font-size:22px}
+.sys span{font-size:20px;color:#c8d0e3}
+.roles{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.role{background:#fff;color:var(--ink);border-radius:var(--r);padding:30px 28px;position:relative;overflow:hidden}
+.role::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:var(--amber)}
+.role .who{position:relative;z-index:1;font:900 30px/1.2 var(--serif);color:var(--navy)}
+.role .who small{display:block;font:500 20px/1.4 var(--sans);color:var(--cobalt);letter-spacing:.06em;margin-top:4px}
+.role ul{position:relative;z-index:1;margin:18px 0 0;padding:0;list-style:none}
+.role li{padding:8px 0 8px 30px;position:relative;font-size:21px;line-height:1.5}
+.role li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:12px;border-radius:3px;background:var(--gold);transform:rotate(45deg)}
+.goal{margin-top:40px;padding:34px 38px;border-radius:var(--r);background:linear-gradient(120deg,var(--sun),#ffdf9a);color:var(--navy);display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px}
+.goal small{font:700 20px/1 var(--sans);letter-spacing:.14em}
+.goal p{margin:0;font:900 clamp(26px,2.8vw,38px)/1.35 var(--serif)}
+.plan2{margin-top:80px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:28px}
+.plan2 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.plan2 h3{color:#fff;margin:10px 0 18px}
+.plan2 .pill{display:inline-block;font:700 20px/1.2 var(--sans);color:var(--navy);background:var(--sun);padding:8px 16px;border-radius:999px}
+.plan2 ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.plan2 li{background:rgba(255,255,255,.1);border-radius:14px;padding:14px 18px;font-size:21px}
+.plan2 li b{color:var(--sun)}
+
+/* ---------- MEDIA ---------- */
+.media{background:var(--stone)}
+.film{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.film video{width:100%;aspect-ratio:16/9;border-radius:var(--r);background:#000;box-shadow:0 30px 60px rgba(20,33,61,.22)}
+.vis{margin-top:70px;columns:4 240px;column-gap:18px}
+.vis figure{break-inside:avoid;margin:0 0 18px;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
+.vis img{width:100%;height:auto}
+.vis figcaption{font-size:20px;padding:12px 16px;color:var(--ink-2)}
+
+/* ---------- CTA + FOOTER ---------- */
+.cta{background:var(--paper);text-align:center;padding:110px 0}
+.cta .logo-dark{width:min(460px,80vw);color:var(--ink);margin:0 auto 26px}
+.cta h2{margin-bottom:16px}
+.cta .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:30px}
+footer{background:#0d1426;color:#e6e9f2;padding:56px 0 64px;font-size:20px}
+footer .wrap{display:grid;gap:10px}
+footer a{color:var(--sun);text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .co{font-size:21px;color:#fff;margin-bottom:10px}
+
+/* ---------- LIGHTBOX / DOT NAV / TOP ---------- */
+.lb{position:fixed;inset:0;z-index:90;background:rgba(6,10,22,.92);display:none;align-items:center;justify-content:center;padding:70px 80px}
+.lb.open{display:flex}
+.lb img{max-height:84vh;max-width:100%;border-radius:12px;width:auto}
+.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-size:20px;margin:0}
+.lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:999px;width:60px;height:60px;font:700 26px/1 var(--sans);cursor:pointer}
+.lb .close{top:16px;right:18px}.lb .prev{left:14px;top:50%}.lb .next{right:14px;top:50%}
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:12px}
+.dots a{display:block;width:8px;height:8px;border-radius:8px;background:rgba(120,130,150,.55);position:relative;transition:height .25s,background .25s}
+.dots a.on{height:22px;background:var(--gold)}
+.dots a span{position:absolute;right:20px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--navy);color:#fff;font-size:20px;padding:4px 12px;border-radius:8px;opacity:0;pointer-events:none;transition:.2s}
+.dots a:hover span{opacity:1}
+@media (max-width:900px){.dots{display:none}}
+.totop{position:fixed;right:20px;bottom:20px;z-index:45;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:14px 20px;font:700 20px/1 var(--sans);cursor:pointer;opacity:0;pointer-events:none;transition:.3s}
+.totop.show{opacity:1;pointer-events:auto}
+
+/* ---------- ⑬ 取景器開場 ---------- */
+.intro{position:fixed;inset:0;z-index:100;background:#0d1426;display:grid;place-items:center;animation:introOut .7s 2.3s forwards}
+.intro .vf{position:relative;width:min(640px,82vw);padding:40px 34px;color:#fff;animation:focus 1.2s .1s both}
+.intro .vf svg.logo{width:100%;filter:blur(0)}
+.intro .corner{position:absolute;width:34px;height:34px;border:3px solid var(--sun)}
+.intro .c1{left:0;top:0;border-right:0;border-bottom:0}.intro .c2{right:0;top:0;border-left:0;border-bottom:0}
+.intro .c3{left:0;bottom:0;border-right:0;border-top:0}.intro .c4{right:0;bottom:0;border-left:0;border-top:0}
+.intro .lock{position:absolute;left:50%;top:50%;width:80px;height:80px;margin:-40px;border:2px solid var(--sun);border-radius:50%;animation:lock 1s 1.2s both}
+.intro .flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .5s 1.9s both;pointer-events:none}
+.intro .tag{margin-top:18px;text-align:center;font-size:22px;letter-spacing:.3em;color:var(--sun)}
+.intro .skip{position:absolute;right:24px;bottom:24px;background:none;border:2px solid rgba(255,255,255,.6);color:#fff;border-radius:999px;padding:10px 20px;font:700 20px/1 var(--sans);cursor:pointer}
+@keyframes focus{from{transform:scale(1.1);filter:blur(22px);opacity:.3}to{transform:none;filter:blur(0);opacity:1}}
+@keyframes lock{0%{transform:scale(.55);opacity:1}100%{transform:scale(3.8);opacity:0}}
+@keyframes flash{0%{opacity:0}40%{opacity:.16}100%{opacity:0}}
+@keyframes introOut{to{transform:translateY(-100%);visibility:hidden}}
+.intro.gone{display:none}
+
+/* ---------- ⑪ 文字升起 ---------- */
+.js .rise{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(28px);transition:opacity .8s,clip-path .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rise.in{opacity:1;clip-path:inset(0 0 -20% 0);transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1024px){
+  .brand-grid,.case-grid,.film,.spec-wrap,.install,.themes,.proj-hero,.plan2,.module{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr 1fr}
+  .scenes{grid-template-columns:repeat(3,1fr)}
+  .roles{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat{border-bottom:1px solid rgba(255,255,255,.12)}
+}
+@media (max-width:640px){
+  :root{--navh:72px}
+  body{font-size:21px}
+  section{padding:84px 0}
+  .wrap{padding:0 20px}
+  .bento{grid-template-columns:1fr}
+  .card.big{grid-column:auto;grid-row:auto}
+  .scenes{grid-template-columns:1fr 1fr}
+  .where{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr 1fr}
+  .case-strip{grid-template-columns:1fr 1fr}
+  .theme-row{grid-template-columns:repeat(5,minmax(120px,1fr));overflow-x:auto;padding-bottom:8px}
+  .stats .wrap{grid-template-columns:1fr}
+  .stat{border-right:0}
+  .hs-card,.hs-beam{display:none}
+  .hs-list{display:block;margin-top:18px;background:#fff;border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+  .hs-list b{color:var(--navy)}
+  table.tests{font-size:20px}
+  table.tests td:first-child{white-space:normal}
+  .lb{padding:60px 12px}
+  .brand svg{width:150px}
+  .hero{height:160vh}
+  .scroll-cue{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .intro{display:none}
+  .js .rise{opacity:1;clip-path:none;transform:none}
+  .hero{height:auto}.hero-stage{position:relative}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="logo" viewBox="100 300 1880 215"> <path fill="currentColor" fill-opacity="0.996" d="M 1668.65 454.02 L 1678.93 479.52 A 0.69 0.68 63.2 0 1 1678.66 480.36 C 1656.44 494.09 1632.54 497.26 1606.96 497.34 C 1571.52 497.46 1536.01 486.05 1520.38 451.37 C 1507.34 422.46 1509.61 382.78 1529.84 357.63 C 1549.79 332.84 1583.09 325.73 1613.25 326.68 C 1635.87 327.40 1658.39 330.88 1677.71 341.56 A 0.89 0.89 0.0 0 1 1678.11 342.65 L 1668.37 368.20 A 0.45 0.45 0.0 0 1 1667.74 368.44 Q 1647.21 357.15 1623.50 355.15 C 1599.38 353.13 1570.56 355.49 1555.57 377.28 C 1543.37 395.03 1542.14 419.07 1550.35 438.76 Q 1553.43 446.16 1558.60 451.46 C 1573.75 466.97 1595.69 470.89 1617.27 469.35 C 1635.40 468.06 1652.80 463.80 1667.85 453.77 A 0.54 0.54 0.0 0 1 1668.65 454.02 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 811.59 326.83 C 826.20 326.90 841.89 328.77 855.36 334.02 C 889.09 347.18 907.33 376.35 907.18 412.57 C 907.02 448.78 888.54 477.80 854.70 490.67 C 841.18 495.81 825.48 497.55 810.87 497.49 C 796.26 497.43 780.57 495.55 767.10 490.30 C 733.37 477.15 715.13 447.97 715.28 411.76 C 715.43 375.54 733.92 346.52 767.76 333.65 C 781.28 328.51 796.98 326.77 811.59 326.83 Z M 810.98 469.66 C 824.30 469.73 839.15 467.64 850.48 460.33 C 870.76 447.24 877.72 422.02 873.38 399.32 C 869.75 380.39 859.07 366.35 841.34 359.20 C 831.91 355.39 822.00 354.37 811.58 354.32 C 801.16 354.27 791.24 355.18 781.77 358.88 C 763.97 365.85 753.14 379.78 749.31 398.67 C 744.74 421.32 751.43 446.62 771.57 459.91 C 782.83 467.35 797.65 469.59 810.98 469.66 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 946.31 452.24 C 975.79 467.75 1012.21 471.46 1044.85 466.67 Q 1048.51 466.13 1054.40 463.91 C 1063.90 460.33 1068.73 450.72 1065.60 440.96 C 1062.16 430.19 1042.56 427.13 1032.74 426.22 C 1013.35 424.43 993.67 423.55 974.38 419.11 Q 962.77 416.44 953.24 410.12 Q 936.87 399.26 935.91 378.55 C 934.93 357.57 945.88 342.67 964.47 334.44 C 975.62 329.51 987.15 328.05 1000.12 327.22 C 1029.96 325.30 1060.72 328.58 1088.78 338.53 A 0.59 0.59 0.0 0 1 1089.15 339.23 L 1082.10 366.69 A 0.50 0.50 0.0 0 1 1081.38 367.01 C 1079.31 365.92 1075.48 364.21 1072.63 363.25 C 1048.88 355.27 1022.29 353.25 997.04 355.48 C 988.73 356.21 977.40 358.41 972.14 365.03 C 967.03 371.47 967.13 381.41 974.40 386.37 C 983.14 392.35 995.19 393.62 1005.26 394.44 C 1020.33 395.68 1037.09 396.81 1053.36 399.63 C 1064.94 401.63 1077.45 405.73 1085.96 413.55 C 1099.18 425.69 1101.93 442.37 1097.52 459.34 C 1091.48 482.53 1069.57 492.63 1047.41 495.39 Q 1014.27 499.52 980.55 494.22 C 964.94 491.77 950.50 487.05 936.67 480.39 A 0.39 0.39 0.0 0 1 936.47 479.92 L 945.50 452.57 A 0.57 0.57 0.0 0 1 946.31 452.24 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 693.81 494.57 L 656.93 494.57 A 0.67 0.67 0.0 0 1 656.40 494.31 L 613.45 438.89 A 0.97 0.97 0.0 0 0 612.69 438.52 L 557.60 438.52 A 0.85 0.85 0.0 0 0 556.75 439.37 L 556.75 494.21 A 0.33 0.33 0.0 0 1 556.42 494.54 L 525.12 494.54 A 0.40 0.39 -90.0 0 1 524.73 494.14 L 524.73 329.92 A 0.57 0.56 90.0 0 1 525.29 329.35 Q 567.23 329.07 621.51 329.13 C 643.26 329.15 664.62 332.77 678.55 349.54 C 690.51 363.93 692.56 386.25 685.85 403.35 C 680.46 417.09 667.29 427.58 653.21 431.67 Q 650.66 432.41 648.48 433.10 A 0.40 0.39 62.3 0 0 648.29 433.72 Q 668.10 459.18 683.10 478.88 Q 688.66 486.18 694.13 493.96 A 0.39 0.39 0.0 0 1 693.81 494.57 Z M 557.26 410.51 Q 588.27 410.68 624.24 410.55 C 637.69 410.51 652.80 404.03 655.68 390.04 C 657.67 380.33 656.07 369.26 647.52 362.87 C 640.93 357.95 630.84 356.50 622.50 356.47 Q 594.08 356.37 557.37 356.68 A 0.54 0.54 0.0 0 0 556.84 357.22 L 556.84 410.09 A 0.42 0.42 0.0 0 0 557.26 410.51 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 1138.03 493.75 L 1138.03 329.36 A 0.30 0.30 0.0 0 1 1138.33 329.06 Q 1197.02 328.97 1239.23 329.19 Q 1248.87 329.23 1260.75 332.22 C 1278.32 336.64 1292.00 347.37 1297.58 364.62 C 1307.21 394.44 1293.12 425.57 1262.30 434.54 Q 1248.23 438.64 1233.25 438.60 Q 1200.61 438.52 1170.44 438.66 A 0.58 0.58 0.0 0 0 1169.86 439.24 L 1169.86 493.87 A 0.65 0.65 0.0 0 1 1169.21 494.52 L 1138.79 494.52 A 0.77 0.76 -90.0 0 1 1138.03 493.75 Z M 1169.63 357.17 L 1170.00 410.29 A 0.48 0.48 0.0 0 0 1170.48 410.77 L 1239.38 410.29 A 28.08 24.47 -0.4 0 0 1267.29 385.62 L 1267.25 380.48 A 28.08 24.47 -0.4 0 0 1239.00 356.21 L 1170.10 356.69 A 0.48 0.48 0.0 0 0 1169.63 357.17 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 1768.67 356.49 L 1707.07 356.49 A 0.34 0.34 0.0 0 1 1706.73 356.15 L 1706.73 329.39 A 0.34 0.34 0.0 0 1 1707.07 329.05 L 1862.98 329.05 A 0.34 0.34 0.0 0 1 1863.32 329.39 L 1863.32 356.13 A 0.34 0.34 0.0 0 1 1862.98 356.47 L 1801.40 356.47 A 0.34 0.34 0.0 0 0 1801.06 356.81 L 1801.06 493.82 A 0.34 0.34 0.0 0 1 1800.72 494.16 L 1769.35 494.16 A 0.34 0.34 0.0 0 1 1769.01 493.82 L 1769.01 356.83 A 0.34 0.34 0.0 0 0 1768.67 356.49 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 1908.02 335.30 L 1898.68 335.30 A 0.39 0.39 0.0 0 0 1898.29 335.69 L 1898.29 357.76 A 0.39 0.39 0.0 0 1 1897.90 358.15 L 1891.86 358.15 A 0.39 0.39 0.0 0 1 1891.47 357.76 L 1891.47 335.60 A 0.39 0.39 0.0 0 0 1891.08 335.21 L 1881.89 335.21 A 0.39 0.39 0.0 0 1 1881.50 334.82 L 1881.50 329.51 A 0.39 0.39 0.0 0 1 1881.89 329.12 L 1908.02 329.12 A 0.39 0.39 0.0 0 1 1908.41 329.51 L 1908.41 334.91 A 0.39 0.39 0.0 0 1 1908.02 335.30 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 211.19 354.31 L 145.82 494.24 A 0.46 0.45 11.8 0 1 145.40 494.51 L 111.84 494.51 A 0.49 0.49 0.0 0 1 111.40 493.81 L 190.18 329.77 A 1.00 0.98 12.9 0 1 191.07 329.22 L 232.84 329.22 A 0.29 0.27 76.0 0 1 233.09 329.38 Q 273.85 412.22 312.41 494.06 A 0.30 0.29 -12.6 0 1 312.14 494.48 L 277.92 494.48 A 0.56 0.56 0.0 0 1 277.41 494.15 L 211.74 354.30 A 0.31 0.30 -45.3 0 0 211.19 354.31 Z"></path> <rect fill="currentColor" fill-opacity="0.996" x="340.32" y="329.22" width="147.92" height="28.22" rx="0.53"></rect> <rect fill="currentColor" fill-opacity="0.996" x="1333.19" y="329.22" width="147.26" height="28.28" rx="0.52"></rect> <path fill="currentColor" fill-opacity="0.996" d="M 1935.08 341.24 Q 1932.07 348.15 1929.34 353.21 Q 1927.86 355.94 1927.77 356.03 Q 1927.00 356.71 1925.37 356.21 A 1.11 1.11 0.0 0 1 1924.73 355.67 L 1917.94 342.25 A 0.02 0.02 0.0 0 0 1917.91 342.26 L 1917.91 357.63 A 0.41 0.41 0.0 0 1 1917.50 358.04 L 1911.78 358.04 A 0.49 0.49 0.0 0 1 1911.29 357.55 L 1911.29 329.91 A 0.63 0.62 -90.0 0 1 1911.91 329.28 L 1917.81 329.28 A 0.87 0.86 76.5 0 1 1918.58 329.76 L 1926.45 345.32 A 0.32 0.32 0.0 0 0 1927.02 345.32 L 1934.44 329.86 A 1.01 1.00 12.5 0 1 1935.35 329.29 L 1941.74 329.29 A 0.60 0.59 90.0 0 1 1942.33 329.89 L 1942.33 357.78 A 0.36 0.35 -0.0 0 1 1941.97 358.13 L 1935.69 358.13 A 0.37 0.36 0.0 0 1 1935.32 357.77 L 1935.32 341.29 A 0.13 0.13 0.0 0 0 1935.08 341.24 Z"></path> <rect fill="currentColor" fill-opacity="0.996" x="340.49" y="396.84" width="131.56" height="28.56" rx="0.66"></rect> <path fill="currentColor" fill-opacity="0.996" d="M 1479.98 494.53 L 1333.68 494.53 A 0.61 0.61 0.0 0 1 1333.07 493.92 L 1333.07 397.49 A 0.61 0.61 0.0 0 1 1333.68 396.88 L 1465.56 396.88 A 0.61 0.61 0.0 0 1 1466.17 397.49 L 1466.17 424.78 A 0.61 0.61 0.0 0 1 1465.56 425.39 L 1365.05 425.39 A 0.61 0.61 0.0 0 0 1364.44 426.00 L 1364.44 464.66 A 0.61 0.61 0.0 0 0 1365.05 465.27 L 1479.98 465.27 A 0.61 0.61 0.0 0 1 1480.59 465.88 L 1480.59 493.92 A 0.61 0.61 0.0 0 1 1479.98 494.53 Z"></path> <path fill="currentColor" fill-opacity="0.996" d="M 180.48 446.70 L 192.69 420.59 A 0.50 0.50 0.0 0 1 193.14 420.30 L 230.94 420.30 A 0.50 0.50 0.0 0 1 231.39 420.59 L 243.66 446.70 A 0.50 0.50 0.0 0 1 243.20 447.41 L 180.94 447.41 A 0.50 0.50 0.0 0 1 180.48 446.70 Z"></path> <rect fill="currentColor" fill-opacity="0.996" x="-74.04" y="-14.67" transform="translate(414.49,479.88) rotate(-0.1)" width="148.08" height="29.34" rx="0.74"></rect> </symbol></defs></svg>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="vf">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <svg class="logo" viewBox="0 0 1880 215"><use href="#logo"/></svg>
+    <div class="tag">彩繪發電 × 建築美學 × 永續未來</div>
+    <span class="lock"></span>
+  </div>
+  <div class="flash"></div>
+  <button class="skip" type="button" id="skipIntro">跳過</button>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" id="brandTop" href="#" aria-label="AEROSPECT 回到頂端"><svg viewBox="0 0 1880 215" role="img" aria-label="AEROSPECT"><use href="#logo"/></svg></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">選單</button>
+    <ul id="menu">
+      <li><a href="#brand">品牌</a></li>
+      <li><a href="#collection">產品</a></li>
+      <li><a href="#tech">技術</a></li>
+      <li><a href="#apply">應用</a></li>
+      <li><a href="#case">案例</a></li>
+      <li><a href="#project">合作計畫</a></li>
+      <li><a href="#media">影音</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top" data-nav="首頁">
+  <div class="hero-stage">
+    <div class="hero-frame" id="heroFrame">
+      <video autoplay muted loop playsinline preload="none" poster="images/poster-hero.webp" aria-hidden="true">
+        <source src="video/hero-case.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-copy">
+      <div class="wrap">
+        <svg class="hero-logo" viewBox="0 0 1880 215" role="img" aria-label="AEROSPECT"><use href="#logo"/></svg>
+        <div class="hero-sub">彩繪發電 × 建築美學 × 永續未來</div>
+        <h1>讓建築，成為更美好的力量</h1>
+        <p class="lead">AEROSPECT 彩繪光電，讓每一面建築表面，都能發電、說故事、創造價值——為建築注入能源，為城市開啟淨零未來。</p>
+        <div class="btns">
+          <a class="btn btn-sun" href="#collection">看產品系列 →</a>
+          <a class="btn btn-ghost" href="#project">工研院合作計畫</a>
+          <a class="btn btn-ghost" href="#media">▶ 品牌影片</a>
+        </div>
+        <div class="hero-maker">宸田國際有限公司｜POWERING A MORE BEAUTIFUL TOMORROW</div>
+      </div>
+    </div>
+    <div class="scroll-cue">往下探索 ↓</div>
+  </div>
+</section>
+
+<section class="stats" aria-label="重點數字" data-nav="關鍵數字">
+  <div class="wrap" id="stats">
+    <div class="stat" style="--stat:0"><div class="stat-num" data-n="80"><span class="u">%</span></div><p>Pmax 功率保留率可達<br>長期穩定高效輸出</p></div>
+    <div class="stat" style="--stat:1"><div class="stat-num" data-n="2,000"><span class="u">小時</span></div><p>耐候性測試<br>ASTM G154-23 外觀無龜裂</p></div>
+    <div class="stat" style="--stat:2"><div class="stat-num" data-n="5,400"><span class="u">Pa</span></div><p>抗 17 級強風<br>結構穩固，適應極端氣候</p></div>
+    <div class="stat" style="--stat:3"><div class="stat-num" data-n="1,000"><span class="u">小時</span></div><p>85°C／85% RH 耐濕測試<br>IEC 61215-2</p></div>
+  </div>
+</section>
+
+<section class="brand-sec cells" id="brand" data-nav="品牌理念">
+  <div class="wrap brand-grid">
+    <div>
+      <span class="eyebrow">BRAND｜品牌理念</span>
+      <blockquote class="big rise" style="margin-top:22px">建築不只是建築，<br>更是<em>會發電的藝術作品</em>。</blockquote>
+      <p class="lead">AEROSPECT 是宸田國際有限公司推出的彩繪光電品牌。我們把太陽光電模組與全彩功能性彩膜結合，讓建築立面、屋頂與展示牆在發電的同時，呈現大理石、板岩、名畫與在地文化的面貌——建築美學與清潔能源，不必二選一。</p>
+      <div class="pillars">
+        <div class="pillar" style="--c:#2e9e5b"><i></i><b>發電節能</b><span>再生能源</span></div>
+        <div class="pillar" style="--c:#e3843a"><i></i><b>藝術美學</b><span>文化融合</span></div>
+        <div class="pillar" style="--c:#2448b8"><i></i><b>建築應用</b><span>加掛式設計</span></div>
+        <div class="pillar" style="--c:#7a4bb8"><i></i><b>高性能技術</b><span>系統整合</span></div>
+        <div class="pillar" style="--c:#c2357a"><i></i><b>公共價值</b><span>教育展示</span></div>
+        <div class="pillar" style="--c:#1e7a4c"><i></i><b>ESG 永續</b><span>低碳未來</span></div>
+      </div>
+    </div>
+    <figure class="brand-fig" style="margin:0">
+      <img src="images/poster-brand.webp" alt="彩繪光電立面與屋頂光電結合的建築鳥瞰" width="1000" height="562">
+      <figcaption style="background:#fff;padding:14px 20px">讓建築表皮開始發電——彩繪立面 × 屋頂光電</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="collection" id="collection" data-nav="產品系列">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">COLLECTION｜產品系列</span>
+      <h2 class="rise">五種表面，每一面都會發電</h2>
+      <p class="lead">從沉穩的石材紋理到經典名畫，AEROSPECT 讓光電板成為建築的立面材。點選圖上的光點，看看每一種表面。</p>
+    </div>
+    <div class="hs" id="hs">
+      <img src="images/collection.webp" alt="AEROSPECT 五種彩繪光電板：黑色大理石、白色大理石、天然板岩、藝術典藏、沉穩岩韻" width="1000" height="667">
+    </div>
+    <div class="chips" id="hsChips"></div>
+    <div class="hs-list" id="hsList"></div>
+
+    <div class="themes">
+      <div>
+        <span class="eyebrow">ARTISTIC DESIGN｜彩繪主題</span>
+        <h3 style="margin:14px 0 14px;font-size:clamp(30px,3vw,42px)">文化之美，也能創造綠能</h3>
+        <p class="lead">結合文化、藝術與在地特色，打造獨一無二的發電建築。圖樣可依場域與品牌量身設計。</p>
+      </div>
+      <div class="theme-row">
+        <figure class="theme"><img src="images/theme-0.webp" alt="青花瓷紋樣彩繪光電" width="188" height="424"><figcaption><b>青花瓷</b>中華文化</figcaption></figure>
+        <figure class="theme"><img src="images/theme-1.webp" alt="山水畫彩繪光電" width="188" height="424"><figcaption><b>山水畫</b>東方美學</figcaption></figure>
+        <figure class="theme"><img src="images/theme-2.webp" alt="書法藝術彩繪光電" width="188" height="424"><figcaption><b>書法藝術</b>文化意象</figcaption></figure>
+        <figure class="theme"><img src="images/theme-3.webp" alt="花鳥典藏圖像彩繪光電" width="188" height="424"><figcaption><b>典藏圖像</b>藝術延伸</figcaption></figure>
+        <figure class="theme"><img src="images/theme-4.webp" alt="地方特色波紋彩繪光電" width="188" height="424"><figcaption><b>地方特色</b>城市行銷</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="module">
+      <img src="images/blue-white-wall.webp" alt="青花瓷主題彩繪光電牆，五片模組並排於建築外牆" width="1000" height="667">
+      <div class="module-body">
+        <span class="eyebrow" style="color:var(--sun)">MODULE｜模組規格</span>
+        <h3 style="margin-top:12px">450W 單片標準規格</h3>
+        <p>示範模組：赫碩光電 Voyager PV（航海家一號 VPB23A8 系列）</p>
+        <dl class="spec">
+          <dt>長度</dt><dd>1,722 mm（約 172.2 公分）</dd>
+          <dt>寬度</dt><dd>1,134 mm（約 113.4 公分）</dd>
+          <dt>厚度</dt><dd>40 mm（約 4 公分）</dd>
+          <dt>重量</dt><dd>25 公斤／片</dd>
+          <dt>功率</dt><dd>450W</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tech" id="tech" data-nav="核心技術">
+  <div class="wrap sec-head">
+    <span class="eyebrow">CORE ADVANTAGES｜系統核心優勢</span>
+    <h2 class="rise">好看，更要耐得住日曬風雨</h2>
+    <p class="lead">創新科技 × 極致性能 × 永續未來。每一項性能，都有國際標準的測試數據支撐。</p>
+  </div>
+  <div class="marquee" id="mq" aria-label="通過的測試標準">
+    <div class="marquee-track">
+      <span>REACH</span><span>RoHS</span><span>CNS 7614 防焰一級</span><span>ASTM G154-23</span><span>ASTM D2244-23</span><span>IEC 61215-2</span><span>ASTM D2244-25</span><span>ASTM D968-25</span><span>抗 17 級風 5,400 Pa</span>
+      <span aria-hidden="true">REACH</span><span aria-hidden="true">RoHS</span><span aria-hidden="true">CNS 7614 防焰一級</span><span aria-hidden="true">ASTM G154-23</span><span aria-hidden="true">ASTM D2244-23</span><span aria-hidden="true">IEC 61215-2</span><span aria-hidden="true">ASTM D2244-25</span><span aria-hidden="true">ASTM D968-25</span><span aria-hidden="true">抗 17 級風 5,400 Pa</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="bento">
+      <article class="card big">
+        <video controls playsinline preload="none" poster="images/poster-test.webp">
+          <source src="video/quality-test.mp4" type="video/mp4">
+        </video>
+        <div class="body">
+          <span class="tag" style="color:var(--sun)">品質驗證影片</span>
+          <h3>耐候、耐濕、防焰、耐磨，一支影片看完</h3>
+          <p>從耐濕老化試驗箱、落砂磨耗到彩膜更換，實際記錄 AEROSPECT 全彩功能性彩膜的驗證過程。耐刮、自潔、低反光，讓立面長年維持好看。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/panel-macro.webp" alt="光電板表面在光線下的特寫" width="1000" height="562">
+        <div class="body"><span class="tag">SPECTRIX</span><h3>光譜工程</h3><p>光譜選擇性技術，優化發電效率，提升彩光與高透環境下的能量表現。</p></div>
+      </article>
+      <article class="card">
+        <img src="images/film-peel.webp" alt="戴手套的技術人員揭起光電板上的彩繪薄膜" width="1000" height="562">
+        <div class="body"><span class="tag">REPLACEABLE</span><h3>可更換式彩繪薄膜</h3><p>撕除、換新、重新設計——一座建築，持續創造新的形象價值。</p></div>
+      </article>
+      <article class="card">
+        <img src="images/test-uv.webp" alt="光電板在藍光試驗箱中進行耐候測試" width="1000" height="562">
+        <div class="body"><span class="tag">WEATHERING</span><h3>耐候 2,000 小時</h3><p>ASTM G154-23 耐候測試後外觀無龜裂、起泡及剝離；色差僅 1.19。</p></div>
+      </article>
+      <article class="card">
+        <img src="images/test-sand.webp" alt="落砂磨耗試驗中的彩膜表面特寫" width="1000" height="562">
+        <div class="body"><span class="tag">ABRASION</span><h3>落砂磨耗 134 L/mil</h3><p>ASTM D968-25 落砂磨耗試驗，表面耐刮耐磨。</p></div>
+      </article>
+    </div>
+
+    <div class="install">
+      <figure class="install-fig"><img src="images/install.webp" alt="加掛式安裝示意圖：彩繪光電模組、乾式扣件支架、通風隔熱腔體、既有建築外牆" width="490" height="305"></figure>
+      <div>
+        <span class="eyebrow">INSTALLATION｜加掛式安裝</span>
+        <h3 style="margin:14px 0 6px;font-size:clamp(30px,3vw,42px)">不破壞原結構，直接掛上既有外牆</h3>
+        <ol class="layers">
+          <li><div><b>彩繪光電模組</b><span>AEROSPECT 彩繪表面，發電也是立面材</span></div></li>
+          <li><div><b>SCS 乾式扣件掛法</b><span>創新乾式安裝結構，快速施工、高強度固定，降低工時與維護成本</span></div></li>
+          <li><div><b>通風隔熱腔體</b><span>形成空氣對流層，有效降低熱累積，提升模組效率、延長系統壽命</span></div></li>
+          <li><div><b>既有建築外牆</b><span>加掛式設計，不破壞原有結構</span></div></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="spec-wrap">
+      <figure class="spec-fig" data-lb="images/film-spec.webp" data-cap="太陽光電板全彩功能性彩膜｜產品規格與性能">
+        <img src="images/film-spec.webp" alt="AEROSPECT 太陽光電板全彩功能性彩膜產品規格與性能表" width="708" height="1000">
+      </figure>
+      <div>
+        <span class="eyebrow">SPECIFICATION｜彩膜性能</span>
+        <h3 style="margin:14px 0 24px;font-size:clamp(30px,3vw,42px)">太陽光電板全彩功能性彩膜</h3>
+        <div class="tests-block">
+          <table class="tests"><caption>01 環保與防焰性能</caption>
+            <tr><th>檢測項目</th><th>測試結果</th></tr>
+            <tr><td>REACH</td><td>253 項高關注物質（SVHC）篩檢，濃度均小於 0.1%（w/w）</td></tr>
+            <tr><td>RoHS</td><td>測試結果通過</td></tr>
+            <tr><td>CNS 7614</td><td>通過防焰一級</td></tr>
+          </table>
+        </div>
+        <div class="tests-block">
+          <table class="tests"><caption>02 耐候與耐濕性能</caption>
+            <tr><th>測試標準</th><th>測試條件</th><th>結果</th></tr>
+            <tr><td>ASTM G154-23</td><td>耐候性測試 2,000 h</td><td>外觀無龜裂、起泡及剝離</td></tr>
+            <tr><td>ASTM D2244-23</td><td>色差測試 2,000 h</td><td>色差 1.19</td></tr>
+            <tr><td>IEC 61215-2</td><td>85°C／85% RH／1,000 h</td><td>外觀無龜裂、起泡及剝離</td></tr>
+            <tr><td>ASTM D2244-25</td><td>耐濕色差 85°C／85% RH／1,000 h</td><td>色差 0.68</td></tr>
+          </table>
+        </div>
+        <div class="tests-block">
+          <table class="tests"><caption>03 耐磨性能</caption>
+            <tr><th>測試標準</th><th>測試條件</th><th>結果</th></tr>
+            <tr><td>ASTM D968-25</td><td>落砂磨耗試驗</td><td>134 L/mil</td></tr>
+          </table>
+        </div>
+        <p class="note">資料依據：AEROSPECT 全彩功能性彩膜規格說明書。以上為彩膜性能摘要，個別測試不等同完整光電模組產品驗證。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="apply cells" id="apply" data-nav="應用場景">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">APPLICATION｜應用場景</span>
+      <h2 class="rise">從校園到地標，處處都能發電</h2>
+      <p class="lead">彩繪光電可廣泛應用於各類建築與公共空間：校園、場館、停車場、公共建築。</p>
+    </div>
+    <div class="scenes">
+      <figure class="scene"><img src="images/scene-0.webp" alt="文化場館外牆的金色彩繪光電示意" width="400" height="284"><figcaption><b>文化場館／博物館</b>藝術展示 × 發電</figcaption></figure>
+      <figure class="scene"><img src="images/scene-1.webp" alt="公共建築外牆的花卉彩繪光電示意" width="400" height="284"><figcaption><b>公共建築／政府機關</b>城市意象 × ESG</figcaption></figure>
+      <figure class="scene"><img src="images/scene-2.webp" alt="商場外牆的牡丹彩繪光電示意" width="400" height="284"><figcaption><b>商場百貨／品牌門市</b>品牌形象 × 廣告媒體</figcaption></figure>
+      <figure class="scene"><img src="images/scene-3.webp" alt="學校建築的彩繪光電示意" width="400" height="284"><figcaption><b>學校／教育機構</b>環境教育 × 校園美化</figcaption></figure>
+      <figure class="scene"><img src="images/scene-4.webp" alt="飯店外牆的山海彩繪光電示意" width="400" height="284"><figcaption><b>飯店／觀光景區</b>地方文化 × 地標景觀</figcaption></figure>
+    </div>
+    <div class="where">
+      <div class="where-card"><img src="images/facade-color.webp" alt="彩繪光電立面在陽光下發光" width="1000" height="484"><div class="txt"><h3>彩繪立面 × 屋頂光電</h3><p>立面負責美學與發電，屋頂擴大發電面積，讓整棟建築一起產生能源。</p></div></div>
+      <div class="where-card"><img src="images/sunset.webp" alt="山巒間的日出" width="1000" height="562"><div class="txt"><h3>為城市開啟淨零未來</h3><p>每一面會發電的牆，都是城市低碳轉型的一塊拼圖。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="case" data-nav="示範案例">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">CASE｜示範案例</span>
+      <h2 class="rise">雲林縣崙背國中・學生專項運動館</h2>
+      <p class="lead">一座會發電、會教學的運動館：彩繪光電立面為校園帶來色彩，也讓節能減碳成為看得見的日常教材。</p>
+    </div>
+    <div class="case-grid">
+      <div class="case-video">
+        <video controls playsinline preload="none" poster="images/poster-case.webp">
+          <source src="video/case-lunbei.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="case-facts">
+        <div class="fact"><b>300 坪單層空間</b><span>體育教學、社團活動、專項訓練</span></div>
+        <div class="fact"><b>建築能效 1+</b><span>邁向近零碳校園</span></div>
+        <div class="fact"><b>SDGs 可視化教育</b><span>能源看板即時呈現發電資訊，學生每天都看得到</span></div>
+      </div>
+    </div>
+    <div class="case-strip" id="caseStrip">
+      <figure data-lb="images/case-aerial.webp" data-cap="崙背國中學生專項運動館鳥瞰"><img src="images/case-aerial.webp" alt="崙背國中學生專項運動館鳥瞰，彩繪光電立面" width="1000" height="490"><figcaption>運動館鳥瞰</figcaption></figure>
+      <figure data-lb="images/case-front.webp" data-cap="運動館正面的彩繪光電立面"><img src="images/case-front.webp" alt="運動館正面的彩繪光電立面與學生" width="1000" height="490" style="object-position:50% 40%"><figcaption>彩繪光電立面</figcaption></figure>
+      <figure data-lb="images/case-mosaic.webp" data-cap="彩繪光電板近看"><img src="images/case-mosaic.webp" alt="彩繪光電板的編織紋樣近看" width="1000" height="490"><figcaption>彩繪紋樣近看</figcaption></figure>
+      <figure data-lb="images/case-meter.webp" data-cap="能源看板即時顯示發電資訊"><img src="images/case-meter.webp" alt="牆上的能源資訊看板" width="1000" height="490"><figcaption>能源資訊看板</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="project" id="project" data-nav="合作計畫">
+  <div class="wrap">
+    <div class="sec-head" style="max-width:1100px">
+      <span class="eyebrow">PARTNERSHIP｜重要合作會議</span>
+      <div class="partners">
+        <div class="partner"><div><b>宸田國際能源部</b><small>宸田國際有限公司</small></div></div>
+        <span class="x">×</span>
+        <div class="partner"><div><b>工業技術研究院</b><small>Industrial Technology Research Institute</small></div></div>
+      </div>
+      <h2 class="rise">印刷產業智慧綠能暨<br>能源韌性微電網示範計畫</h2>
+      <div class="slogan"><span>自發自用</span><span>穩定供電</span><span>低碳營運</span></div>
+    </div>
+
+    <div class="proj-hero">
+      <figure><img data-slot="IMG-001" src="images/bems-system.webp" alt="建築結合彩繪立面、屋頂光電、儲能與能源管理系統的示意" width="1000" height="562"></figure>
+      <div class="system">
+        <h3 style="color:#fff;margin-bottom:6px">示範場域三大系統</h3>
+        <div class="sys"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18M5 20l2-9h10l2 9M9 11l-1 9M15 11l1 9M6 15.5h12"/><circle cx="17" cy="5" r="2"/></svg></i><div><b>屋頂光電</b><span>出租或自發自用</span></div></div>
+        <div class="sys"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="15" rx="1"/><path d="M4 9h16M10 3v15M8 21h8"/></svg></i><div><b>AEROSPECT 彩繪光電展示牆</b><span>讓工廠立面成為品牌與綠能的展示面</span></div></div>
+        <div class="sys"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M10 2h4M12 8l-2 4h4l-2 4"/></svg></i><div><b>儲能 ESCO＋智慧能源管理系統</b><span>穩定供電、提升能源韌性</span></div></div>
+      </div>
+    </div>
+
+    <h3 style="color:#fff;margin-top:70px">宸田 × 工研院｜雙方合作定位</h3>
+    <div class="roles" style="margin-top:24px">
+      <div class="role"><div class="who">工研院<small>研發與技術驗證</small></div>
+        <ul><li>研發、技術驗證</li><li>示範場域規劃</li><li>政府研發與節能補助資源評估及對接</li></ul></div>
+      <div class="role"><div class="who">宸田<small>產業架構與彩繪光電</small></div>
+        <ul><li>印刷產業架構開發</li><li>彩繪光電技術</li><li>市場整合</li></ul></div>
+      <div class="role"><div class="who">築略<small>資金與投資</small></div>
+        <ul><li>資金合作</li><li>投資評估</li></ul></div>
+    </div>
+    <div class="goal"><small>共同目標</small><p>建立可複製、可推廣的產業新商業模式</p></div>
+
+    <div class="plan2">
+      <img data-slot="IMG-002" src="images/scene-1.webp" alt="公有建築外牆結合彩繪光電的示意" width="400" height="284">
+      <div>
+        <span class="pill">同步推動</span>
+        <h3>117 年度中央政府公有既有建築物<br>能效改善及淨零示範補助計畫</h3>
+        <ul>
+          <li><b>建築外殼節能改善</b>　外牆隔熱改善</li>
+          <li><b>屋頂隔熱改善</b>　含屋頂綠化</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="media" id="media" data-nav="品牌影音">
+  <div class="wrap">
+    <div class="film">
+      <video controls playsinline preload="none" poster="images/poster-brand.webp">
+        <source src="video/brand-film.mp4" type="video/mp4">
+      </video>
+      <div>
+        <span class="eyebrow">BRAND FILM｜品牌影片</span>
+        <h2 class="rise" style="margin:16px 0 16px">彩繪發電型<br>建築能源作業系統</h2>
+        <p class="lead">美學 × 發電 × 耐候 × 永續。30 秒看懂 AEROSPECT 如何讓建築表皮開始發電。</p>
+      </div>
+    </div>
+    <div class="sec-head" style="margin:90px 0 0">
+      <span class="eyebrow">VISUALS｜品牌視覺</span>
+      <h3 style="font-size:clamp(30px,3vw,42px)">品牌主視覺與型錄</h3>
+      <p class="lead">點選圖片可放大檢視，用鍵盤 ← → 切換。</p>
+    </div>
+    <div class="vis" id="vis">
+      <figure data-lb="images/collection.webp" data-cap="AEROSPECT 彩繪光電系列主視覺"><img src="images/collection.webp" alt="AEROSPECT 彩繪光電系列主視覺" width="1000" height="667"><figcaption>彩繪光電系列主視覺</figcaption></figure>
+      <figure data-lb="images/catalog.webp" data-cap="高性能彩繪光電｜品牌型錄"><img src="images/catalog.webp" alt="AEROSPECT 高性能彩繪光電型錄" width="667" height="1000"><figcaption>高性能彩繪光電型錄</figcaption></figure>
+      <figure data-lb="images/blue-white-wall.webp" data-cap="青花瓷主題彩繪光電牆與模組規格"><img src="images/blue-white-wall.webp" alt="青花瓷主題彩繪光電牆" width="1000" height="667"><figcaption>青花瓷主題光電牆</figcaption></figure>
+      <figure data-lb="images/film-spec.webp" data-cap="全彩功能性彩膜｜產品規格與性能"><img src="images/film-spec.webp" alt="全彩功能性彩膜規格表" width="708" height="1000"><figcaption>彩膜產品規格與性能</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta cells" data-nav="攜手合作">
+  <div class="wrap">
+    <svg class="logo-dark" viewBox="0 0 1880 215" role="img" aria-label="AEROSPECT"><use href="#logo"/></svg>
+    <h2 class="rise">讓建築表皮，開始發電</h2>
+    <p class="lead" style="margin:0 auto">高效發電 × 建築美學 × 文化融合 × 永續價值。宸田國際有限公司，期待與您一起，讓下一座建築成為會發電的藝術作品。</p>
+    <div class="btns">
+      <a class="btn btn-ink" href="#collection">再看一次產品系列</a>
+      <a class="btn btn-sun" href="#project">了解合作計畫</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="co">AEROSPECT™ 彩繪光電｜宸田國際有限公司</div>
+    <div>本網頁由 <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">TAVA AI</a> 製作</div>
+    <div>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></div>
+    <div>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></div>
+    <div><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></div>
+  </div>
+</footer>
+
+<nav class="dots" id="dots" aria-label="段落導覽"></nav>
+<button class="totop" id="totop" type="button">↑ 回到頂端</button>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="圖片檢視">
+  <button class="close" type="button" aria-label="關閉">✕</button>
+  <button class="prev" type="button" aria-label="上一張">←</button>
+  <img alt="">
+  <button class="next" type="button" aria-label="下一張">→</button>
+  <p></p>
+</div>
+
+<script>
+(function(){
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ⑬ intro — once per browser session, skippable, pure-CSS exit as fallback */
+  var intro = document.getElementById('intro');
+  try{ if(sessionStorage.getItem('aero-intro') || RM){ intro.classList.add('gone'); } sessionStorage.setItem('aero-intro','1'); }catch(e){}
+  document.getElementById('skipIntro').addEventListener('click', function(){ intro.classList.add('gone'); });
+  setTimeout(function(){ intro.classList.add('gone'); }, 3100);
+
+  /* nav */
+  var nav = document.getElementById('nav'), totop = document.getElementById('totop');
+  function onScrollUI(){ var y = scrollY; nav.classList.toggle('solid', y > innerHeight*0.6); totop.classList.toggle('show', y > 500); }
+  addEventListener('scroll', onScrollUI, {passive:true}); onScrollUI();
+  var menuBtn = document.getElementById('menuBtn'), menu = document.getElementById('menu');
+  menuBtn.addEventListener('click', function(){ var o = menu.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); });
+  menu.addEventListener('click', function(e){ if(e.target.tagName==='A'){ menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false);} });
+  function toTop(e){ if(e) e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); setTimeout(function(){ if(window.scrollY>2) window.scrollTo({top:0,behavior:'instant'}); }, 700); }
+  document.getElementById('brandTop').addEventListener('click', toTop);
+  totop.addEventListener('click', toTop);
+
+  /* ⑧ hero shrink-to-card */
+  var frame = document.getElementById('heroFrame'), cur = 0, target = 0;
+  function heroTarget(){ var mob = innerWidth < 640, inset = mob ? 14 : 10; var p = Math.min(1, Math.max(0, scrollY / (innerHeight*1.55)));
+    var e = -(Math.cos(Math.PI*p)-1)/2; target = e; return {inset:inset, r: mob?22:18}; }
+  function heroLoop(){ var o = heroTarget(); cur += (target-cur)*.18; var w = innerWidth, sx = Math.max((w-2*o.inset*6)/w, .9);
+    var s = 1 - (1-sx)*cur; frame.style.transform = 'scale('+s.toFixed(4)+')'; frame.style.borderRadius = (o.r*cur*2).toFixed(1)+'px';
+    if(Math.abs(target-cur) > .001 || scrollY < innerHeight*2) requestAnimationFrame(heroLoop); else ticking = false; }
+  var ticking = false;
+  if(!RM){ addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(heroLoop);} }, {passive:true}); }
+
+  /* ⑨ rolling digits — final value visible by default */
+  document.querySelectorAll('.stat-num').forEach(function(el, si){
+    var raw = el.getAttribute('data-n'), unit = el.querySelector('.u'), pos = 0, frag = document.createDocumentFragment();
+    var sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = raw; frag.appendChild(sr);
+    raw.split('').forEach(function(ch){
+      if(/\d/.test(ch)){ var d = document.createElement('span'); d.className = 'stat-digit'; d.setAttribute('aria-hidden','true');
+        d.style.setProperty('--end', 20 + (+ch)); d.style.setProperty('--pos', pos++);
+        var reel = document.createElement('span'); reel.className = 'reel'; for(var k=0;k<30;k++){ var s = document.createElement('span'); s.textContent = k%10; reel.appendChild(s); }
+        d.appendChild(reel); frag.appendChild(d);
+      } else { var sp = document.createElement('span'); sp.className = 'sep'; sp.setAttribute('aria-hidden','true'); sp.textContent = ch; frag.appendChild(sp); }
+    });
+    el.insertBefore(frag, unit);
+  });
+  var statsBox = document.getElementById('stats');
+  if(!RM && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(es, ob){ es.forEach(function(e){ if(e.isIntersecting){ statsBox.setAttribute('data-motion','ready');
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ statsBox.setAttribute('data-motion','running'); }); }); ob.disconnect(); } }); }, {threshold:.25}).observe(statsBox);
+  }
+
+  /* ⑩ marquee runs only when visible */
+  var mq = document.getElementById('mq');
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(e){ mq.classList.toggle('run', e.isIntersecting && !RM); }); }).observe(mq); }
+
+  /* ⑪ rise — threshold 0 + failsafe so nothing stays hidden */
+  var rises = document.querySelectorAll('.rise');
+  if('IntersectionObserver' in window && !RM){
+    var ro = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target);} }); }, {threshold:0, rootMargin:'0px 0px -8% 0px'});
+    rises.forEach(function(r){ ro.observe(r); });
+    setTimeout(function(){ rises.forEach(function(r){ r.classList.add('in'); }); }, 1800);
+  } else rises.forEach(function(r){ r.classList.add('in'); });
+
+  /* ④ hotspots on the collection image */
+  var HS = [
+    {x:12,y:66,t:'黑色大理石',e:'BLACK MARBLE',d:'深邃黑底配白色紋理，沉穩大器，適合企業總部與精品立面。'},
+    {x:30.5,y:66,t:'白色大理石',e:'WHITE MARBLE',d:'明亮潔白的石紋，讓光電板化身典雅的建築石材。'},
+    {x:49.5,y:66,t:'天然板岩',e:'NATURAL SLATE',d:'層理分明的岩石肌理，展現自然與力量感。'},
+    {x:68.5,y:88,t:'藝術典藏',e:'ART COLLECTION',d:'經典名畫也能上牆發電，把建築變成一座戶外美術館。'},
+    {x:87.5,y:66,t:'沉穩岩韻',e:'DARK STONE',d:'深灰岩紋低調耐看，與現代建築立面自然融合。'}
+  ];
+  var hs = document.getElementById('hs'), chips = document.getElementById('hsChips'), list = document.getElementById('hsList');
+  var beam = document.createElement('div'); beam.className = 'hs-beam'; hs.appendChild(beam);
+  var card = document.createElement('div'); card.className = 'hs-card'; card.setAttribute('aria-live','polite'); hs.appendChild(card);
+  var dots = [], active = -1;
+  HS.forEach(function(h, i){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'hs-dot'; b.textContent = i+1; b.style.left = h.x+'%'; b.style.top = h.y+'%';
+    b.setAttribute('aria-label', h.t); b.setAttribute('aria-expanded','false'); b.addEventListener('click', function(){ show(i); }); hs.appendChild(b); dots.push(b);
+    var c = document.createElement('button'); c.type = 'button'; c.className = 'chip'; c.textContent = (i+1)+'　'+h.t; c.addEventListener('click', function(){ show(i); }); chips.appendChild(c);
+  });
+  function show(i){
+    active = i; var h = HS[i], W = hs.clientWidth, H = hs.clientHeight;
+    dots.forEach(function(d, k){ d.setAttribute('aria-expanded', k===i); }); chips.querySelectorAll('.chip').forEach(function(c, k){ c.classList.toggle('on', k===i); });
+    card.innerHTML = '<b>'+h.t+'</b><small>'+h.e+'</small><p>'+h.d+'</p>';
+    list.innerHTML = '<b>'+h.t+'</b>｜'+h.d;
+    var px = h.x/100*W, py = h.y/100*H, cw = Math.min(360, W*.4), right = px + 40 + cw < W - 16;
+    var cx = right ? px + 40 : px - 40 - cw; card.style.left = cx+'px'; card.style.width = cw+'px';
+    var cardY = H*0.95 - card.offsetHeight/2 - 10;
+    beam.classList.remove('on'); beam.style.top = Math.min(py, cardY)+'px';
+    beam.style.left = (right ? px+23 : cx+cw)+'px'; beam.style.width = Math.max(0, (right ? cx - px - 23 : px - 23 - cx - cw))+'px';
+    card.classList.remove('on'); requestAnimationFrame(function(){ beam.classList.add('on'); setTimeout(function(){ card.classList.add('on'); }, 200); });
+  }
+  show(0);
+  addEventListener('resize', function(){ if(active>=0) show(active); });
+
+  /* lightbox */
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('p'), group = [], gi = 0;
+  document.querySelectorAll('[data-lb]').forEach(function(f){ f.addEventListener('click', function(){
+    var host = f.closest('#vis, #caseStrip') || f; group = Array.prototype.slice.call(host.matches('[data-lb]') ? [host] : host.querySelectorAll('[data-lb]')); gi = group.indexOf(f); open(); }); });
+  function open(){ var f = group[gi]; lbImg.src = f.getAttribute('data-lb'); lbImg.alt = f.getAttribute('data-cap'); lbCap.textContent = f.getAttribute('data-cap'); lb.classList.add('open'); }
+  function step(n){ if(group.length<2) return; gi = (gi + n + group.length) % group.length; open(); }
+  lb.querySelector('.close').onclick = function(){ lb.classList.remove('open'); };
+  lb.querySelector('.prev').onclick = function(){ step(-1); }; lb.querySelector('.next').onclick = function(){ step(1); };
+  lb.addEventListener('click', function(e){ if(e.target === lb) lb.classList.remove('open'); });
+  addEventListener('keydown', function(e){ if(!lb.classList.contains('open')) return; if(e.key==='Escape') lb.classList.remove('open'); if(e.key==='ArrowLeft') step(-1); if(e.key==='ArrowRight') step(1); });
+
+  /* ⑲ dot nav */
+  var secs = Array.prototype.slice.call(document.querySelectorAll('main section[data-nav]')), dotBox = document.getElementById('dots');
+  secs.forEach(function(s){ var a = document.createElement('a'); a.href = '#'; a.innerHTML = '<span>'+s.getAttribute('data-nav')+'</span>'; a.setAttribute('aria-label', s.getAttribute('data-nav'));
+    a.addEventListener('click', function(e){ e.preventDefault(); scrollTo({top: s.getBoundingClientRect().top + scrollY - (s.classList.contains('hero')?0:nav.offsetHeight), behavior:'smooth'}); }); dotBox.appendChild(a); });
+  function dotSync(){ var idx = 0; secs.forEach(function(s, i){ if(s.getBoundingClientRect().top < innerHeight*.35) idx = i; }); dotBox.querySelectorAll('a').forEach(function(a, i){ a.classList.toggle('on', i===idx); }); }
+  addEventListener('scroll', dotSync, {passive:true}); dotSync();
+
+  /* ㉑ no orphan characters in Chinese headings/paragraphs */
+  document.querySelectorAll('main h1, main h2, main h3, main p, main li').forEach(function(el){
+    var cs = getComputedStyle(el); if(cs.display.indexOf('flex')>-1 || cs.display.indexOf('grid')>-1) return;
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), last = null, n; while(n = w.nextNode()){ if(n.nodeValue.trim()) last = n; }
+    if(!last || el.textContent.trim().length < 8) return; var t = last.nodeValue.replace(/\s+$/,''); var len = /[。，、！？：；）」』]$/.test(t) ? 5 : 4;
+    if(t.length <= len || /\s/.test(t.slice(-len)) || (t.slice(-len).match(/[一-鿿]/g)||[]).length < 2) return;
+    var tail = last.splitText(t.length - len); var sp = document.createElement('span'); sp.style.whiteSpace = 'nowrap'; tail.parentNode.insertBefore(sp, tail); sp.appendChild(tail);
+  });
+})();
+</script>
+</body>
+</html>
